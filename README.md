@@ -8,7 +8,9 @@ Jednoduchá webová aplikácia pre Evanjelický cirkevný zbor v Tornali.
 ## Spustenie
 
 ### Backend
-```bash
-cd backend
-npm install
-npm start
+git init
+git add .
+git commit -m "Initial commit - Evanjelický zbor Tornala app"
+git branch -M main
+git remote add origin <URL_TVOJHO_REPO>
+git push -u origin main
